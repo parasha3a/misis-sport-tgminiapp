@@ -1,0 +1,21 @@
+[Unit]
+Description=MISIS Sport web and API
+After=network.target
+
+[Service]
+Type=simple
+User=misis-sport
+Group=misis-sport
+WorkingDirectory=/opt/misis-sport
+ExecStart=/usr/bin/node --env-file=/opt/misis-sport/.env /opt/misis-sport/src/server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/misis-sport/data
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

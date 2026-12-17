@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+data/telegram.sqlite3*
+.env
+data/bookings.sqlite3*
+.env.*
+!.env.example
+node_modules/
+.DS_Store

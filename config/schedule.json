@@ -1,0 +1,42 @@
+{
+  "bookingDaysAhead": 30,
+  "durationMinutes": 90,
+  "reminderMinutes": 60,
+  "times": [
+    "09:00",
+    "10:30",
+    "12:00",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00",
+    "19:30"
+  ],
+  "sections": [
+    {
+      "id": "gym",
+      "name": "Тренажёрный зал",
+      "description": "Самостоятельная тренировка",
+      "capacity": 20
+    },
+    {
+      "id": "games",
+      "name": "Игровой зал",
+      "description": "Волейбол и баскетбол",
+      "capacity": 24
+    },
+    {
+      "id": "chess",
+      "name": "Шахматы",
+      "description": "Игра и разбор партий",
+      "capacity": 12
+    },
+    {
+      "id": "fitness",
+      "name": "Групповые занятия",
+      "description": "Растяжка и общая подготовка",
+      "capacity": 16
+    }
+  ],
+  "newsChannelUrl": "https://t.me/sportmisis"
+}
