@@ -7,3 +7,4 @@ data/bookings.sqlite3*
 !.env.example
 node_modules/
 .DS_Store
+_site/
